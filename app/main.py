@@ -4,13 +4,15 @@ from app.cinema.bar import CinemaBar
 from app.cinema.hall import CinemaHall
 
 
-def cinema_visit(customers: list, hall_number: int,
-                 cleaner: str, movie: str) -> None:
+def cinema_visit(customers: list,
+                 hall_number: int,
+                 cleaner: str,
+                 movie: str) -> None:
     customers_list = [
         Customer(customer["name"], customer["food"])
         for customer in customers]
     hall = CinemaHall(hall_number)
     cleaner = Cleaner(cleaner)
     for customer in customers_list:
-        CinemaBar.sell_product(customer, customer.food)
+        CinemaBar.sell_product(customer.food, customer)
     hall.movie_session(movie, customers_list, cleaner)
