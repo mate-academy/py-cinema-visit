@@ -3,6 +3,7 @@ from app.cinema.customer import Customer
 from app.cinema.hall import CinemaHall
 from app.cinema.cinema_staff import Cleaner
 
+
 def cinema_visit(
     customers: list,
     hall_number: int,
