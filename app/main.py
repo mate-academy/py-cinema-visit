@@ -17,7 +17,7 @@ def cinema_visit(
             name=customer["name"],
             food=customer["food"]
         )
-        CinemaBar.sell_product(new_customer, customer["food"])
+        CinemaBar.sell_product(customer["food"], new_customer)
         list_customers.append(new_customer)
     hall = CinemaHall(hall_number)
     cleaner_instance = Cleaner(cleaner)
