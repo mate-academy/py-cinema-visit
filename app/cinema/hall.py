@@ -1,3 +1,6 @@
+from app.people.cinema_staff import Cleaner
+
+
 class CinemaHall:
     def __init__(self, number: int) -> None:
         self.number = number
@@ -13,4 +16,6 @@ class CinemaHall:
             customer.watch_movie()
         print(f'"{movie_name}" ended.')
         cleaning_staff.clean_hall(hall_number=self.number)
+
+
 
