@@ -16,6 +16,3 @@ class CinemaHall:
             customer.watch_movie()
         print(f'"{movie_name}" ended.')
         cleaning_staff.clean_hall(hall_number=self.number)
-
-
-
