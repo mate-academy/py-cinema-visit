@@ -14,16 +14,13 @@ def cinema_visit(
 
     for customer_data in customers:
         customer = Customer(
-            name=customer_data["name"],
-            food=customer_data["food"]
+            customer_data["name"],
+            customer_data["food"]
         )
 
         customer_objects.append(customer)
 
-        CinemaBar.sell_product(
-            product=customer.food,
-            customer=customer
-        )
+        CinemaBar.sell_product(customer.food, customer)
 
     cinema_hall = CinemaHall(hall_number)
     cleaning_staff = Cleaner(cleaner)
