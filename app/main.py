@@ -8,7 +8,7 @@ def cinema_visit(
     customers: list,
     hall_number: int,
     cleaner: str,
-    movie_name: str,
+    movie: str,
 ) -> None:
     customer_instances = [
         Customer(name=person["name"], food=person["food"])
@@ -21,7 +21,7 @@ def cinema_visit(
 
     hall = CinemaHall(number=hall_number)
     hall.movie_session(
-        movie_name=movie_name,
+        movie_name=movie,
         customers=customer_instances,
         cleaning_staff=cleaner_instance
     )
