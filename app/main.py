@@ -20,7 +20,7 @@ def cinema_visit(
         Customer(customer["name"], customer["food"]) for customer in customers
     ]
     for customer in customers:
-        CinemaBar.sell_product(customer, customer.food)
+        CinemaBar.sell_product(customer.food, customer)
 
     hall = CinemaHall(hall_number)
     cleaning_staff = Cleaner(cleaner)
