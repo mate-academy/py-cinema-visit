@@ -5,7 +5,7 @@ from app.people.customer import Customer
 
 
 def cinema_visit(
-    customers: list,
+    customers: list[dict],
     hall_number: int,
     cleaner: str,
     movie: str,
@@ -14,13 +14,14 @@ def cinema_visit(
         Customer(name=customer["name"], food=customer["food"])
         for customer in customers
     ]
+    hall = CinemaHall(number=hall_number)
+    cleaning_staff = Cleaner(name=cleaner)
+
     for customer in customer_instances:
         CinemaBar.sell_product(product=customer.food, customer=customer)
 
-    cinema_hall = CinemaHall(number=hall_number)
-    cleaning_staff = Cleaner(name=cleaner)
-    cinema_hall.movie_session(
+    hall.movie_session(
         movie_name=movie,
         customers=customer_instances,
-        cleaning_staff=cleaning_staff,
+        cleaning_staff=cleaning_staff
     )
