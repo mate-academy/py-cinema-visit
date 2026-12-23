@@ -1,0 +1,1 @@
+"""Customers and cinema staff."""
