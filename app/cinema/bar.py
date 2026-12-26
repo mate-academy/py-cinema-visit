@@ -1,2 +1,4 @@
-def buy_popcorn() -> None:
-    print("I bought popcorn and a soda.")
+class CinemaBar:
+    @staticmethod
+    def sell_product(product: str, customer) -> None:
+        print(f"Cinema bar sold {product} to {customer.name}.")
