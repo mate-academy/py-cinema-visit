@@ -5,7 +5,9 @@ from app.people.customer import Customer
 
 
 def cinema_visit(customers: list,
-                 hall_number: int, cleaner: str, movie: str) -> None:
+                 hall_number: int,
+                 cleaner: str,
+                 movie: str) -> None:
     customers_objects = [Customer(c["name"], c["food"]) for c in customers]
 
     for customer in customers_objects:
